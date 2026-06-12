@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Philadelphia Equipment LLC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt=""></a>
+            <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <a href="tel:2155553847" class="nav-phone"><i class="fas fa-phone"></i> (215) 555-EQUIP</a>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-bg"><img src="hero-home.jpg" alt=""></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Contact Us</h1>
+                <p>Rental quotes, sales inquiries, and support</p>
+                <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">CONTACT</span>
+                    <h3>Get In Touch</h3>
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div><h4>Location</h4><p>3400 Aramingo Avenue<br>Philadelphia, PA 19134</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <div><h4>Phone</h4><p>(215) 555-3847<br>24/7 Emergency Support</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div><h4>Email</h4><p>rent@phillyequip.com<br>sales@phillyequip.com</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div><h4>Hours</h4><p>Mon-Sat: 6:00 AM - 6:00 PM<br>Sun: Emergency Only</p></div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 25px; font-size: 1.3rem;">Request a Rental Quote</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group"><label>Name</label><input type="text" placeholder="Full name" required></div>
+                            <div class="form-group"><label>Company</label><input type="text" placeholder="Company name"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Email</label><input type="email" placeholder="email@company.com" required></div>
+                            <div class="form-group"><label>Phone</label><input type="tel" placeholder="(215) 555-0000" required></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Equipment Needed</label>
+                                <select>
+                                    <option>Select equipment type</option>
+                                    <option>Excavator</option><option>Bulldozer</option><option>Skid Steer</option>
+                                    <option>Loader</option><option>Crane</option><option>Compactor</option><option>Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group"><label>Rental Duration</label>
+                                <select>
+                                    <option>Select duration</option>
+                                    <option>Daily</option><option>Weekly</option><option>Monthly</option><option>Long-term</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group"><label>Project Details</label><textarea rows="4" placeholder="Tell us about your project..."></textarea></div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Get My Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="" class="footer-logo">
+                    <p>Heavy equipment rental and sales serving Philadelphia since 2003.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="equipment.html">Equipment</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 3400 Aramingo Ave, Philadelphia, PA</p>
+                    <p><i class="fas fa-phone"></i> (215) 555-EQUIP</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philadelphia Equipment LLC. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
